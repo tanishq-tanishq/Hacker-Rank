@@ -6,8 +6,8 @@ This repository contains five Python 3 solutions to HackerRank programming chall
 
 ## HackerRank Profile
 
-- **Name:** Sunil Kumar
-- **Username:** [@yadavsudhirkuma2](https://www.hackerrank.com/profile/yadavsudhirkuma2)
+- **Name:** TANISHQ
+- **Username:** [@yadavsudhirkuma2](https://www.hackerrank.com/profile/tanishqd31)
 - **Platform:** HackerRank
 - **Badge:** Problem Solving – 3 Stars
 
